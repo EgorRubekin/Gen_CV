@@ -1,0 +1,27 @@
+{
+  "part": "B",
+  "executed_code_cells": 7,
+  "error_outputs": 0,
+  "scalar_counts": {
+    "GAN/loss_D": 862,
+    "GAN/loss_G": 862,
+    "GAN/real_logit": 862,
+    "GAN/fake_logit": 862
+  },
+  "image_counts": {
+    "GAN/EMA_fixed_z": 14,
+    "EMA generated faces": 1,
+    "Interpolation in Z: alpha 0 to 1": 1,
+    "A | mix cutoff 2 | mix cutoff 5 | mix cutoff 8 | B": 1
+  },
+  "checkpoints": {
+    "stylegan_G_final.pth": {
+      "size": 13639939,
+      "sha256": "74aa2e4650ea33236470bc9a692aa4bc227362673eda6ba9e494b960cb289069"
+    },
+    "stylegan_D_final.pth": {
+      "size": 14140481,
+      "sha256": "0eeef8962f13a237b1f2cab2140abc1552836d230ffe8690f5cc0b2c5ad7080f"
+    }
+  }
+}

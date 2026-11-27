@@ -1,0 +1,26 @@
+{
+  "part": "A",
+  "executed_code_cells": 10,
+  "error_outputs": 0,
+  "scalar_counts": {
+    "train/total": 268,
+    "train/recon": 268,
+    "train/kl": 268,
+    "epoch/train_total": 20,
+    "epoch/valid_total": 20,
+    "epoch/train_recon": 20,
+    "epoch/valid_recon": 20,
+    "epoch/train_kl": 20,
+    "epoch/valid_kl": 20
+  },
+  "image_counts": {
+    "VAE/original_reconstruction": 20,
+    "Edit/alpha_sweep": 2
+  },
+  "checkpoints": {
+    "vae_final.pth": {
+      "size": 61971053,
+      "sha256": "2e843b887c5d079e0b67c9793555a3f68fb6ea7a37114495faa6766077d20fa4"
+    }
+  }
+}
